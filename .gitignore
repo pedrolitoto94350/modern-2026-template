@@ -1,0 +1,25 @@
+# Fichiers temporaires
+*.tmp
+*.temp
+*.log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fichiers IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Fichiers de build
+dist/
+build/
+node_modules/
+
+# Archives (on garde seulement modern-2026-template.tar.gz)
+*.zip
+*.tar
+!modern-2026-template.tar.gz
